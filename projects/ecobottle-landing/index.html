@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoBottle | Landing Page Produit</title>
+    <meta
+      name="description"
+      content="EcoBottle: bouteille reutilisable premium. Landing page produit avec probleme, solution, benefices, avis clients, FAQ et bouton d'achat fictif."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Syne:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top">EcoBottle</a>
+        <nav aria-label="Navigation principale">
+          <ul class="nav-links">
+            <li><a href="#probleme">Probleme</a></li>
+            <li><a href="#solution">Solution</a></li>
+            <li><a href="#benefices">Benefices</a></li>
+            <li><a href="#avis">Avis</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="../../index.html">Portfolio</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy" data-reveal>
+            <p class="eyebrow">Bouteille reutilisable premium</p>
+            <h1>Hydratation propre. Style minimal. Impact reel.</h1>
+            <p>
+              EcoBottle remplace vos bouteilles jetables avec un design elegant,
+              une isolation performante et une vraie experience quotidienne.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" id="buy-now-top" type="button">
+                Acheter maintenant - 39 EUR
+              </button>
+              <a class="btn btn-secondary" href="#solution">Voir la solution</a>
+            </div>
+            <p class="hero-note">Paiement et achat fictifs pour demo portfolio.</p>
+          </div>
+
+          <figure class="hero-media" data-reveal>
+            <img
+              src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=1000&q=80"
+              alt="Bouteille reutilisable premium EcoBottle"
+              loading="lazy"
+            />
+            <figcaption>Finition mate anti-traces, acier inox 18/8, 750 ml</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section problem" id="probleme" data-reveal>
+        <div class="container">
+          <p class="section-label">Probleme</p>
+          <h2>Les habitudes d'hydratation actuelles coutent cher et polluent.</h2>
+          <div class="problem-grid">
+            <article class="problem-card">
+              <h3>Jetable partout</h3>
+              <p>
+                Les bouteilles plastique s'accumulent rapidement et finissent
+                souvent hors des circuits de recyclage.
+              </p>
+            </article>
+            <article class="problem-card">
+              <h3>Qualite mediocre</h3>
+              <p>
+                Beaucoup de gourdes bas de gamme gardent mal la temperature et
+                alterent le gout de l'eau.
+              </p>
+            </article>
+            <article class="problem-card">
+              <h3>Design peu inspire</h3>
+              <p>
+                Les produits standards ne donnent pas envie d'etre utilises tous
+                les jours, au bureau comme en deplacement.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section solution" id="solution" data-reveal>
+        <div class="container solution-grid">
+          <div class="solution-copy">
+            <p class="section-label">Solution</p>
+            <h2>EcoBottle combine performance, esthetique et durabilite.</h2>
+            <p>
+              Pensee pour un usage quotidien exigeant, EcoBottle conserve votre
+              boisson froide pendant 24h et chaude pendant 12h, sans fuite.
+            </p>
+            <ul class="solution-list">
+              <li>Isolation double paroi sous vide</li>
+              <li>Bouchon etanche, ouverture facile</li>
+              <li>Materiaux durables sans BPA</li>
+            </ul>
+          </div>
+          <div class="solution-panel">
+            <p>Modele phare</p>
+            <strong>EcoBottle One</strong>
+            <span>750 ml</span>
+            <span>39 EUR</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section benefits" id="benefices" data-reveal>
+        <div class="container">
+          <p class="section-label">Benefices</p>
+          <h2>Une structure simple, orientee conversion.</h2>
+          <div class="benefits-grid">
+            <article class="benefit-card">
+              <h3>Economies continues</h3>
+              <p>Reduisez les achats repetes de bouteilles a usage unique.</p>
+            </article>
+            <article class="benefit-card">
+              <h3>Confort quotidien</h3>
+              <p>Temperature stable, prise en main ergonomique, zero fuite.</p>
+            </article>
+            <article class="benefit-card">
+              <h3>Image premium</h3>
+              <p>Design minimal qui valorise un mode de vie plus responsable.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews" id="avis" data-reveal>
+        <div class="container">
+          <p class="section-label">Avis clients</p>
+          <h2>Retour d'experience des premiers utilisateurs.</h2>
+          <div class="reviews-grid">
+            <article class="review-card">
+              <p>
+                "Je l'utilise au bureau tous les jours. L'eau reste fraiche
+                toute la journee et le design est vraiment propre."
+              </p>
+              <h3>Sarah K.</h3>
+            </article>
+            <article class="review-card">
+              <p>
+                "Qualite superieure a mes anciennes gourdes. Aucun gout
+                metallique, fermeture fiable, facile a nettoyer."
+              </p>
+              <h3>Youssef B.</h3>
+            </article>
+            <article class="review-card">
+              <p>
+                "Je voulais un produit utile et beau. EcoBottle coche les deux
+                cases sans compromis."
+              </p>
+              <h3>Meriem A.</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" data-reveal>
+        <div class="container">
+          <p class="section-label">FAQ</p>
+          <h2>Questions frequentes avant achat.</h2>
+          <div class="faq-list">
+            <details>
+              <summary>La bouteille passe-t-elle au lave-vaisselle ?</summary>
+              <p>
+                Le corps se lave de preference a la main pour preserver la
+                finition. Le bouchon peut passer au lave-vaisselle.
+              </p>
+            </details>
+            <details>
+              <summary>Est-ce adapte aux boissons chaudes ?</summary>
+              <p>
+                Oui. EcoBottle maintient la chaleur jusqu'a 12 heures avec une
+                excellente retention thermique.
+              </p>
+            </details>
+            <details>
+              <summary>Le bouchon est-il totalement etanche ?</summary>
+              <p>
+                Oui. Le joint silicone assure une etancheite complete meme dans
+                un sac de travail.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta" data-reveal>
+        <div class="container cta-wrap">
+          <p class="section-label">Pret a passer au reutilisable ?</p>
+          <h2>Faites le switch aujourd'hui.</h2>
+          <p>
+            Bouton d'achat fictif pour demonstration de landing page produit
+            dans un portfolio.
+          </p>
+          <button class="btn btn-primary btn-large" id="buy-now-bottom" type="button">
+            Acheter EcoBottle - 39 EUR
+          </button>
+          <p id="purchase-feedback" class="purchase-feedback" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> EcoBottle. Projet fictif portfolio.</p>
+      </div>
+    </footer>
+  </body>
+</html>

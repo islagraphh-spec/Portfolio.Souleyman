@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Souleyman Azeddine | Développeur Web</title>
+    <meta
+      name="description"
+      content="Portfolio de Souleyman Azeddine, développeur web à Rabat. Création de sites vitrines modernes, rapides et optimisés mobile."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top">Souleyman Azeddine</a>
+        <nav aria-label="Navigation principale">
+          <ul class="nav-links">
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-content">
+          <p class="eyebrow">Développeur Web</p>
+          <h1>Souleyman Azeddine</h1>
+          <p class="hero-text">
+            Je crée des sites vitrines modernes et rapides pour aider les
+            petits business à avoir une présence professionnelle en ligne.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Voir mes projets</a>
+            <a class="btn btn-secondary" href="#contact">Me contacter</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container">
+          <h2>À propos</h2>
+          <div class="about-text">
+            <p>
+              Je suis développeur web basé à Rabat, spécialisé dans la création
+              de sites vitrines modernes, rapides et optimisés pour mobile.
+            </p>
+            <p>
+              J’aide les petits business à améliorer leur présence en ligne
+              grâce à des sites clairs, professionnels et faciles à naviguer.
+            </p>
+            <p>
+              Je travaille avec rigueur et rapidité afin de livrer des projets
+              propres et efficaces, adaptés aux besoins de chaque client.
+            </p>
+            <p>
+              Mon objectif est simple : créer des sites performants qui
+              valorisent votre activité et inspirent confiance.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <div class="container">
+          <h2>Projets</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-preview preview-1" aria-hidden="true"></div>
+              <div class="project-body">
+                <h3>Site Vitrine Restaurant</h3>
+                <p>
+                  Design clair, menu lisible et réservation rapide pour
+                  améliorer les prises de contact.
+                </p>
+                <a class="project-link" href="projects/le-jardin-d-olive/index.html">Voir le projet</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-preview preview-2" aria-hidden="true"></div>
+              <div class="project-body">
+                <h3>Page Business Local</h3>
+                <p>
+                  Personal branding fort avec presentation, services,
+                  temoignages, CTA et contact.
+                </p>
+                <a class="project-link" href="projects/page-business-local/index.html">Voir le projet</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-preview preview-3" aria-hidden="true"></div>
+              <div class="project-body">
+                <h3>Landing Page Produit</h3>
+                <p>
+                  Structure persuasive pour EcoBottle: probleme, solution,
+                  benefices, avis clients, FAQ et CTA.
+                </p>
+                <a class="project-link" href="projects/ecobottle-landing/index.html">Voir le projet</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container contact-wrap">
+          <div class="contact-intro">
+            <h2>Contact</h2>
+            <p>
+              Discutons de votre projet. Je suis disponible pour des missions
+              freelance à Rabat et à distance.
+            </p>
+          </div>
+
+          <form class="contact-form">
+            <label for="name">Nom</label>
+            <input id="name" name="name" type="text" placeholder="Votre nom" required />
+
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="votre@email.com"
+              required
+            />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Parlez-moi de votre besoin..."
+              required
+            ></textarea>
+
+            <button type="submit" class="btn btn-primary">Envoyer</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Souleyman Azeddine. Tous droits réservés.</p>
+      </div>
+    </footer>
+  </body>
+</html>

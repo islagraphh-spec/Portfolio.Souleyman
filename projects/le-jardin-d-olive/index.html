@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le Jardin d'Olive | Site Vitrine Restaurant</title>
+    <meta
+      name="description"
+      content="Le Jardin d'Olive, restaurant fictif a Rabat. Site vitrine moderne avec menu, galerie et reservation."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="#top">Le Jardin d'Olive</a>
+        <nav aria-label="Navigation principale">
+          <ul class="nav-links">
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">A propos</a></li>
+            <li><a href="#galerie">Galerie</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="../../index.html">Portfolio</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-inner">
+          <p class="hero-kicker">Restaurant mediterraneen a Rabat</p>
+          <h1>Une table chaleureuse entre tradition et modernite.</h1>
+          <p>
+            Le Jardin d'Olive est un concept de restaurant elegant qui met en
+            valeur une cuisine fraiche, locale et genereuse dans une ambiance
+            naturelle.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">Voir le menu</a>
+            <a class="btn btn-secondary" href="#reservation">Reserver une table</a>
+          </div>
+          <ul class="hero-highlights">
+            <li>Produits de saison</li>
+            <li>Service continu</li>
+            <li>Terrasse jardin</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section menu-section" id="menu" data-reveal>
+        <div class="container">
+          <div class="section-head">
+            <p class="section-label">Notre carte</p>
+            <h2>Menu signature</h2>
+            <p>
+              Une selection simple et raffinee, pensee pour un service rapide
+              et une experience premium sur mobile comme sur desktop.
+            </p>
+          </div>
+
+          <div class="menu-grid">
+            <article class="dish-card">
+              <p class="dish-tag">Entree</p>
+              <h3>Burrata, tomates confites, basilic</h3>
+              <p>Texture cremeuse, huile d'olive vierge et pain au levain grille.</p>
+              <span class="dish-price">78 MAD</span>
+            </article>
+
+            <article class="dish-card">
+              <p class="dish-tag">Entree</p>
+              <h3>Veloute de potiron aux epices douces</h3>
+              <p>Croutons maison, creme legere et graines de courge torrefiees.</p>
+              <span class="dish-price">66 MAD</span>
+            </article>
+
+            <article class="dish-card">
+              <p class="dish-tag">Plat</p>
+              <h3>Filet de daurade, citron confit</h3>
+              <p>Legumes de saison rotis et sauce vierge aux herbes fraiches.</p>
+              <span class="dish-price">142 MAD</span>
+            </article>
+
+            <article class="dish-card">
+              <p class="dish-tag">Plat</p>
+              <h3>Poulet fermier, olives et romarin</h3>
+              <p>Cuisson lente, puree de pommes de terre et jus reduction.</p>
+              <span class="dish-price">128 MAD</span>
+            </article>
+
+            <article class="dish-card">
+              <p class="dish-tag">Dessert</p>
+              <h3>Tarte fine aux figues</h3>
+              <p>Pate croustillante, creme vanille et eclats d'amandes grillees.</p>
+              <span class="dish-price">58 MAD</span>
+            </article>
+
+            <article class="dish-card">
+              <p class="dish-tag">Dessert</p>
+              <h3>Mousse chocolat noir 70%</h3>
+              <p>Fleur de sel, huile d'olive douce et zeste d'orange.</p>
+              <span class="dish-price">54 MAD</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about" data-reveal>
+        <div class="container about-grid">
+          <div class="about-visual" role="img" aria-label="Salle du restaurant, tons naturels et lumiere douce"></div>
+          <div class="about-content">
+            <p class="section-label">A propos</p>
+            <h2>Une identite sobre, elegante et accueillante.</h2>
+            <p>
+              Le Jardin d'Olive a ete imagine pour les clients qui veulent une
+              experience culinaire moderne sans perdre le sens de la convivialite.
+            </p>
+            <p>
+              Ce site vitrine met en avant la lisibilite, la rapidite et la
+              clarte des informations essentielles: menu, atmosphere et reservation.
+            </p>
+            <ul class="about-points">
+              <li>Navigation intuitive et rapide</li>
+              <li>Design mobile-first</li>
+              <li>Identite visuelle coherente</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="galerie" data-reveal>
+        <div class="container">
+          <div class="section-head">
+            <p class="section-label">Galerie</p>
+            <h2>Ambiance du lieu</h2>
+            <p>
+              Apercu visuel du restaurant, des plats et de la salle pour rassurer
+              le visiteur avant reservation.
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <figure class="gallery-item item-wide">
+              <img
+                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80"
+                alt="Salle elegante d'un restaurant avec lumiere tamisee"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+                alt="Table dressee pour le service du soir"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="gallery-item item-tall">
+              <img
+                src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80"
+                alt="Plat raffine presente sur assiette blanche"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=900&q=80"
+                alt="Chef dressant une assiette dans une cuisine moderne"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=80"
+                alt="Selection d'entrees fraiches et colorees"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="gallery-item item-wide">
+              <img
+                src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=80"
+                alt="Dessert gourmand servi en fin de repas"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reservation-section" id="reservation" data-reveal>
+        <div class="container reservation-grid">
+          <div class="reservation-copy">
+            <p class="section-label">Reservation</p>
+            <h2>Reservez votre table en quelques secondes.</h2>
+            <p>
+              Formulaire simple et fonctionnel pour confirmer rapidement une
+              demande de reservation.
+            </p>
+            <p class="reservation-note">
+              Confirmation sous 30 minutes pendant les horaires d'ouverture.
+            </p>
+          </div>
+
+          <form id="reservation-form" class="reservation-form">
+            <label for="name">Nom complet</label>
+            <input id="name" name="name" type="text" placeholder="Votre nom" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="vous@email.com" required />
+
+            <label for="phone">Telephone</label>
+            <input id="phone" name="phone" type="tel" placeholder="+212 6 00 00 00 00" required />
+
+            <div class="form-row">
+              <div>
+                <label for="date">Date</label>
+                <input id="date" name="date" type="date" required />
+              </div>
+              <div>
+                <label for="time">Heure</label>
+                <input id="time" name="time" type="time" required />
+              </div>
+              <div>
+                <label for="guests">Personnes</label>
+                <input id="guests" name="guests" type="number" min="1" max="12" value="2" required />
+              </div>
+            </div>
+
+            <label for="message">Message (optionnel)</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Allergies, preference de table, occasion..."
+            ></textarea>
+
+            <button type="submit" class="btn btn-primary">Envoyer la demande</button>
+            <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Le Jardin d'Olive</h3>
+          <p>Restaurant fictif - projet de site vitrine moderne.</p>
+        </div>
+        <div>
+          <h4>Horaires</h4>
+          <ul>
+            <li>Lundi - Jeudi: 12h00 - 23h00</li>
+            <li>Vendredi - Samedi: 12h00 - 00h00</li>
+            <li>Dimanche: 12h00 - 22h00</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Adresse</h4>
+          <p>12 Rue des Orangers, Agdal, Rabat</p>
+          <p>+212 6 32 45 71 90</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; <span id="year"></span> Le Jardin d'Olive. Tous droits reserves.</p>
+      </div>
+    </footer>
+  </body>
+</html>
